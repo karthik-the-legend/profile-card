@@ -1,11 +1,21 @@
 ﻿# Profile Card
 
-A responsive, single-file personal profile page for Karthik K S. It includes a light/dark theme toggle that remembers your choice, adapts to the system preference on first visit, and a button to copy the email address.
+A responsive, single-file personal profile page for Karthik K S.
+
+## Features
+
+- Light and dark themes with saved preference and first-visit system theme detection
+- Five persistent accent colour choices for both themes
+- Animated role typing with a static role when reduced motion is requested
+- 3D flip card with a QR code for the live page and downloadable vCard
+- Keyboard shortcuts: T for theme, C to copy email, F to flip, and ? for the shortcut hint
+- Bengaluru local-time chip, GitHub projects, and social links
+- Responsive layout, accessible controls, and reduced-motion support
 
 ## Open locally
 
-Open `index.html` in any modern web browser. You can double-click the file in File Explorer, or drag it into a browser window. No build tools or dependencies are needed.
+Open `index.html` in a modern web browser. No build tools are required. The QR code uses a small library from cdnjs, so that part needs an internet connection; other page features work locally.
 
-## Publish with GitHub Pages
+## Live site
 
-Create a public repository named `profile-card` and push the `main` branch. Then, in the repository on GitHub, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, and save. GitHub Pages will provide the live URL on that settings page.
+https://karthik-the-legend.github.io/profile-card/
