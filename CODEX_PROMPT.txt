@@ -1,0 +1,11 @@
+PROMPT 1 (paste into Codex, project folder = D:\projects\profile-card):
+
+Create a responsive personal profile card webpage in one index.html file with CSS and JavaScript included. Display my name, professional role and three technical skills using placeholder text. Add a working light/dark mode toggle that remembers my choice using localStorage and respects the system preference on first visit. Ensure the webpage works across desktop and mobile devices. As an extra feature, add a "Copy email" button that copies my email to the clipboard and shows a small "Copied!" toast. Create the file in this project folder and explain how to open it.
+
+PROMPT 2 (improvement / troubleshooting):
+
+Review index.html for accessibility and mobile issues: add aria-labels to the buttons, make sure colour contrast is good in both themes, check the layout at 360px width, and fix anything you find. Then summarise what you changed.
+
+PROMPT 3 (GitHub):
+
+Initialise a git repository here, add a README.md describing the project and how to open it, commit everything, and create a public GitHub repo named profile-card using the GitHub CLI (gh repo create profile-card --public --source=. --push). Also enable GitHub Pages from the main branch and give me the live URL.
